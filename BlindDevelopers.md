@@ -1,10 +1,10 @@
 ---
 title: "Blind Developers"
-subtitle: "A Directory of 48 Creators of Apps While Blind or Low Vision"
+subtitle: "A Directory of 49 Creators of Apps While Blind or Low Vision"
 description: "A directory of software developers who are blind or have low vision, each with up to three of their own apps and where to get them."
 author: "Jamal Mazrui"
 date: "November 2026"
-version: "v2.34.0"
+version: "v2.35.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -27,7 +27,7 @@ keywords:
   - open source
 ---
 
-This directory lists 48 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
+This directory lists 49 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Apps](https://jamalmazrui.github.io/BlindApps/), turns this one around: it lists every qualifying app by these developers, each with its platform, its technology, and any AI involved, plus statistics on the whole collection.
 
@@ -92,6 +92,7 @@ This directory is English-language in scope: it relies on documentation, code, a
   - [Marco Salsiccia](#dev-salsiccia)
   - [Saqib Shaikh](#dev-shaikh)
   - [Tyler Spivey](#dev-spivey)
+  - [Joshua Stirland](#dev-stirland)
   - [James "Jamie" Teh](#dev-teh)
   - [Carter Temm](#dev-temm)
   - [Christopher "Q" Toth](#dev-toth)
@@ -102,7 +103,7 @@ This directory is English-language in scope: it relies on documentation, code, a
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 48 developers have 196 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
+- Between them, the 49 developers have 198 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
 - Nearly half the developers have one app listed, and 9 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 26.
 - 81 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
 
@@ -725,6 +726,17 @@ An add-on, co-created with Christopher Toth, for controlling a remote computer w
 #### [tdsr](https://github.com/tspivey/tdsr) {#tdsr}
 A lightweight console screen reader for macOS and Linux terminals.
 
+### Joshua Stirland {#dev-stirland}
+
+A blind developer of social apps made with screen reader users in mind, who also runs the tweesecake.social Mastodon server.
+Profiles: [Ramblio](https://ramblio.com/), [TweeseCake](https://tweesecake.app/).
+
+#### [Ramblio](https://apps.apple.com/us/app/ramblio/id6749940956) {#ramblio}
+An audio-first social network for iPhone, Windows, Mac, and the web, where members post short voice recordings, talk live in hangouts, gather in communities, and play games by ear.
+
+#### [TweeseCake](https://tweesecake.app/) {#tweesecake}
+A lightweight Windows and Mac client that brings Mastodon, Bluesky, Telegram, GitHub, RSS, and other services into one keyboard-driven window of simple lists, and can also be run without its window.
+
 ### James "Jamie" Teh {#dev-teh}
 
 Co-founder of NV Access and is now an accessibility tech lead at Mozilla.
@@ -806,6 +818,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [QuickMail (Ford)](#quickmail)
 - [Quill (Bishop and Arndt)](#quill)
 - [Quill Radio (Bishop)](#quill-radio)
+- [Ramblio (Stirland)](#ramblio)
 - [Remote Incident Manager (Campbell)](#rim)
 - [ScanMaster (Moodley)](#scanmaster)
 - [Sensor Readout (Louis)](#sensor-readout)
@@ -815,6 +828,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [TD Sound Manager (Dash)](#td-sound-manager)
 - [TG Drop Deck (Gebhard)](#tg-drop-deck)
 - [Time Zone Teller (Leiby)](#time-zone-teller)
+- [TweeseCake (Stirland)](#tweesecake)
 - [Word Champion (Gebhard)](#word-champion)
 
 ### macOS desktop applications
@@ -829,9 +843,11 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [Paperback (Gillespie)](#paperback)
 - [Perspective Intelligence (Doise)](#perspective-intelligence)
 - [Quill (Bishop and Arndt)](#quill)
+- [Ramblio (Stirland)](#ramblio)
 - [Remote Incident Manager (Campbell)](#rim)
 - [tdsr (Spivey)](#tdsr)
 - [TG Drop Deck (Gebhard)](#tg-drop-deck)
+- [TweeseCake (Stirland)](#tweesecake)
 - [VAL: Voice, Alarm & Chimes (Williams)](#val)
 
 ### iOS apps (iPhone and iPad)
@@ -841,6 +857,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [Lumin (Ganesh)](#lumin)
 - [Paperback, awaiting App Store review (Gillespie)](#paperback)
 - [Perspective Intelligence (Doise)](#perspective-intelligence)
+- [Ramblio (Stirland)](#ramblio)
 - [ReVision Fitness (Merren)](#revision-fitness)
 - [ScribeMe (Morad)](#scribeme)
 - [Seeing AI (Shaikh)](#seeing-ai)
@@ -972,6 +989,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [FRAME PDF Studio (Breitenfeldt)](#frame-pdf-studio)
 - [GLOW Accessibility Toolkit (Bishop)](#glow)
 - [NFB 2026 Convention Web App (Meddaugh)](#nfb26)
+- [Ramblio (Stirland)](#ramblio)
 - [Start Testing (Arndt)](#start-testing)
 - [TifloAcosta App (Acosta)](#tifloacosta-app)
 - [Vision AI Assistant (Lovely)](#vision-ai-assistant)
