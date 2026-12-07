@@ -1,10 +1,10 @@
 ---
 title: "Blind Developers"
-subtitle: "A Directory of 49 Creators of Apps While Blind or Low Vision"
+subtitle: "A Directory of 50 Creators of Apps While Blind or Low Vision"
 description: "A directory of software developers who are blind or have low vision, each with up to three of their own apps and where to get them."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v2.36.0"
+version: "v2.37.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -27,7 +27,7 @@ keywords:
   - open source
 ---
 
-This directory lists 49 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
+This directory lists 50 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Apps](https://jamalmazrui.github.io/BlindApps/), turns this one around: it lists every qualifying app by these developers, each with its platform, its technology, and any AI involved, plus statistics on the whole collection.
 
@@ -53,6 +53,7 @@ This directory is English-language in scope: it relies on documentation, code, a
   - [Nicholas Adams](#dev-adams)
   - [Gianluca Apollaro](#dev-apollaro)
   - [Taylor Arndt](#dev-arndt)
+  - [Toni Barth](#dev-barth)
   - [Jeff Bishop](#dev-bishop)
   - [John Boyer](#dev-boyer)
   - [Brandon Bracey](#dev-bracey)
@@ -103,9 +104,9 @@ This directory is English-language in scope: it relies on documentation, code, a
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 49 developers have 204 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
-- Nearly half the developers have one app listed, and 9 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 26.
-- 81 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
+- Between them, the 50 developers have 206 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
+- Nearly half the developers have one app listed, and 9 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
+- 83 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
 
 ## Developers (Alphabetical by Last Name)
 
@@ -146,6 +147,14 @@ Sixteen specialized Swift agents for Claude Code and GitHub Copilot in Visual St
 
 #### [wx-accessible-webview](https://github.com/Community-Access/wx-accessible-webview) {#wx-accessible-webview}
 A wxPython library, installable with `pip install wx-accessible-webview`, that makes embedded web views report correctly to screen readers such as JAWS and NVDA, solving a long-standing accessibility gap for blind developers building Python desktop apps. Also published on PyPI.
+
+### Toni Barth {#dev-barth}
+
+A blind developer in Halle, Germany, who writes open-source tools that make the REAPER audio workstation easier to set up and use with a screen reader.
+Profiles: [GitHub](https://github.com/Timtam).
+
+#### [RABBIT](https://github.com/Timtam/rabbit) {#rabbit}
+The REAPER Accessibility Bootstrap and Bundle Installation Tool, a small Windows and macOS program, written in Rust, that installs and keeps up to date REAPER, OSARA, SWS, ReaPack, ReaKontrol, and other extensions in a few steps, so a screen reader user need not hunt through download pages or fight inaccessible installers.
 
 ### Jeff Bishop {#dev-bishop}
 
@@ -818,6 +827,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [QuickMail (Ford)](#quickmail)
 - [Quill (Bishop and Arndt)](#quill)
 - [Quill Radio (Bishop)](#quill-radio)
+- [RABBIT (Barth)](#rabbit)
 - [Ramblio (Stirland)](#ramblio)
 - [Remote Incident Manager (Campbell)](#rim)
 - [ScanMaster (Moodley)](#scanmaster)
@@ -843,6 +853,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [Paperback (Gillespie)](#paperback)
 - [Perspective Intelligence (Doise)](#perspective-intelligence)
 - [Quill (Bishop and Arndt)](#quill)
+- [RABBIT (Barth)](#rabbit)
 - [Ramblio (Stirland)](#ramblio)
 - [Remote Incident Manager (Campbell)](#rim)
 - [tdsr (Spivey)](#tdsr)
