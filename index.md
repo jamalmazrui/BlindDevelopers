@@ -105,8 +105,8 @@ This directory is English-language in scope: it relies on documentation, code, a
 ## By the Numbers {#by-the-numbers}
 
 - Between them, the 50 developers have 206 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
-- Nearly half the developers have one app listed, and 9 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
-- 83 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
+- Nearly half the developers have one app listed, and 10 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
+- 91 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
 
 ## Developers (Alphabetical by Last Name)
 
