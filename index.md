@@ -1,10 +1,10 @@
 ---
 title: "Blind Developers"
-subtitle: "A Directory of 50 Creators of Apps While Blind or Low Vision"
+subtitle: "A Directory of 51 Creators of Apps While Blind or Low Vision"
 description: "A directory of software developers who are blind or have low vision, each with up to three of their own apps and where to get them."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v2.37.0"
+version: "v2.38.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -27,7 +27,7 @@ keywords:
   - open source
 ---
 
-This directory lists 50 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
+This directory lists 51 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Apps](https://jamalmazrui.github.io/BlindApps/), turns this one around: it lists every qualifying app by these developers, each with its platform, its technology, and any AI involved, plus statistics on the whole collection.
 
@@ -53,6 +53,7 @@ This directory is English-language in scope: it relies on documentation, code, a
   - [Nicholas Adams](#dev-adams)
   - [Gianluca Apollaro](#dev-apollaro)
   - [Taylor Arndt](#dev-arndt)
+  - [Sina Bahram](#dev-bahram)
   - [Toni Barth](#dev-barth)
   - [Jeff Bishop](#dev-bishop)
   - [John Boyer](#dev-boyer)
@@ -104,9 +105,9 @@ This directory is English-language in scope: it relies on documentation, code, a
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 50 developers have 206 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
+- Between them, the 51 developers have 208 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
 - Nearly half the developers have one app listed, and 10 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
-- 91 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
+- 92 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
 
 ## Developers (Alphabetical by Last Name)
 
@@ -147,6 +148,14 @@ Sixteen specialized Swift agents for Claude Code and GitHub Copilot in Visual St
 
 #### [wx-accessible-webview](https://github.com/Community-Access/wx-accessible-webview) {#wx-accessible-webview}
 A wxPython library, installable with `pip install wx-accessible-webview`, that makes embedded web views report correctly to screen readers such as JAWS and NVDA, solving a long-standing accessibility gap for blind developers building Python desktop apps. Also published on PyPI.
+
+### Sina Bahram {#dev-bahram}
+
+A blind computer scientist in North Carolina who founded the inclusive design firm Prime Access Consulting, and was honored by the White House as a Champion of Change in 2012 for making science and technology more accessible.
+Profiles: [GitHub](https://github.com/sinabahram), [Prime Access Consulting](https://www.pac.bz/).
+
+#### [Anova Oven Bridge](https://github.com/sinabahram/anova-oven-bridge) {#anova-oven-bridge}
+Built so that a blind cook can run the oven without sight: one typed command such as bake at 350 for 20 minutes starts, changes or times a cook, and each answer says whether the oven itself confirmed it, in plain text a screen reader or braille display can read.
 
 ### Toni Barth {#dev-barth}
 
@@ -319,6 +328,9 @@ A free, fast, fully accessible document and e-book reader for Windows, macOS and
 
 #### [Codestats](https://github.com/trypsynth/codestats) {#codestats}
 A very fast command-line code-analysis tool that reports detailed statistics about a codebase across 544 programming languages, with prebuilt binaries for Linux, macOS, and Windows.
+
+#### [MacDirStat](https://github.com/trypsynth/MacDirStat) {#macdirstat}
+A free, signed disk-usage app for macOS 15 and later, inspired by WinDirStat: pick a drive, press Go, and get a tree of every file and folder sorted by size, read easily with VoiceOver.
 
 ### Glen Gordon {#dev-gordon}
 
@@ -806,6 +818,7 @@ A customizable talking and chiming clock for iPhone and Mac, compatible with Ste
 Each project links back to its full entry above, ordered by title. Projects that span platforms appear in more than one group. For every app by these developers, grouped by platform, category, and developer, see [Blind Apps](https://jamalmazrui.github.io/BlindApps/).
 
 ### Windows desktop applications
+- [Anova Oven Bridge (Bahram)](#anova-oven-bridge)
 - [Audir (Audio Director Manager) (Lee)](#dlee-audir)
 - [BlindFB (Bracey)](#blindfb)
 - [BlindRSS (Bracey)](#blindrss)
@@ -843,12 +856,14 @@ Each project links back to its full entry above, ordered by title. Projects that
 
 ### macOS desktop applications
 - [AccessTerm (Meloy)](#accessterm)
+- [Anova Oven Bridge (Bahram)](#anova-oven-bridge)
 - [AVM (Accessible Virtual Machine) (Meloy)](#avm)
 - [BlindFB (Bracey)](#blindfb)
 - [BlindRSS (Bracey)](#blindrss)
 - [Bookmark Tree (bmt) (Lee)](#dlee-bmt)
 - [Clipman (Louis)](#clipman)
 - [DexedAccessible (Homme)](#dexedaccessible)
+- [MacDirStat (Gillespie)](#macdirstat)
 - [OSARA (Teh)](#osara)
 - [Paperback (Gillespie)](#paperback)
 - [Perspective Intelligence (Doise)](#perspective-intelligence)
@@ -892,6 +907,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 
 ### Linux and cross-platform desktop
 - [AccessKit (Campbell)](#accesskit)
+- [Anova Oven Bridge (Bahram)](#anova-oven-bridge)
 - [BlindFB (Bracey)](#blindfb)
 - [BlindRSS (Bracey)](#blindrss)
 - [Bookmark Tree (bmt) (Lee)](#dlee-bmt)
