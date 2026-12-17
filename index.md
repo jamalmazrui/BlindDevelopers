@@ -1,10 +1,10 @@
 ---
 title: "Blind Developers"
-subtitle: "A Directory of 53 Creators of Apps While Blind or Low Vision"
+subtitle: "A Directory of 54 Creators of Apps While Blind or Low Vision"
 description: "A directory of software developers who are blind or have low vision, each with up to three of their own apps and where to get them."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v2.43.0"
+version: "v2.44.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -27,7 +27,7 @@ keywords:
   - open source
 ---
 
-This directory lists 53 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
+This directory lists 54 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Apps](https://jamalmazrui.github.io/BlindApps/), turns this one around: it lists every qualifying app by these developers, each with its platform, its technology, and any AI involved, plus statistics on the whole collection.
 
@@ -46,7 +46,7 @@ Developers are listed alphabetically by last name, with the projects grouped by 
 
 This directory is English-language in scope: it relies on documentation, code, and sources available in English. Blind developers who build and publish in other languages are not represented here.
 
-Version 2.43.0, December 2026
+Version 2.44.0, December 2026
 
 ## Table of Contents
 
@@ -72,6 +72,7 @@ Version 2.43.0, December 2026
   - [Bryan Garaventa](#dev-garaventa)
   - [Tony Gebhard](#dev-gebhard)
   - [Quin Gillespie](#dev-gillespie)
+  - [Jonathan Godfrey](#dev-godfrey)
   - [Glen Gordon](#dev-gordon)
   - [Brian Hartgen](#dev-hartgen)
   - [Jim Homme](#dev-homme)
@@ -109,9 +110,9 @@ Version 2.43.0, December 2026
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 53 developers have 218 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
+- Between them, the 54 developers have 219 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
 - Nearly half the developers have one app listed, and 10 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
-- 100 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
+- 101 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
 
 ## Developers (Alphabetical by Last Name)
 
@@ -342,6 +343,13 @@ A very fast command-line code-analysis tool that reports detailed statistics abo
 
 #### [MacDirStat](https://github.com/trypsynth/MacDirStat) {#macdirstat}
 A free, signed disk-usage app for macOS 15 and later, inspired by WinDirStat: pick a drive, press Go, and get a tree of every file and folder sorted by size, read easily with VoiceOver.
+
+### Jonathan Godfrey {#dev-godfrey}
+
+A blind statistician at Massey University in New Zealand and national president of Blind Citizens New Zealand, who created and maintains the BrailleR package for R.
+
+#### [BrailleR](https://github.com/ajrgodfrey/BrailleR) {#brailler}
+He began BrailleR in 2011 to give blind statistics students access to R's graphs, and still maintains it on CRAN.
 
 ### Glen Gordon {#dev-gordon}
 
@@ -843,6 +851,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [BlindTerm (Bracey)](#blindterm)
 - [Bookmark Tree (bmt) (Lee)](#dlee-bmt)
 - [BrailleKeyboard (Adams)](#braillekeyboard)
+- [BrailleR (Godfrey)](#brailler)
 - [Clipman (Louis)](#clipman)
 - [DexedAccessible (Homme)](#dexedaccessible)
 - [FM-DX Servers Lister (Dash)](#fmdx-servers-lister)
@@ -879,6 +888,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [BlindFB (Bracey)](#blindfb)
 - [BlindRSS (Bracey)](#blindrss)
 - [Bookmark Tree (bmt) (Lee)](#dlee-bmt)
+- [BrailleR (Godfrey)](#brailler)
 - [Clipman (Louis)](#clipman)
 - [DexedAccessible (Homme)](#dexedaccessible)
 - [MacDirStat (Gillespie)](#macdirstat)
@@ -930,6 +940,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [BlindRSS (Bracey)](#blindrss)
 - [Bookmark Tree (bmt) (Lee)](#dlee-bmt)
 - [BrailleBlaster (Boyer)](#brailleblaster)
+- [BrailleR (Godfrey)](#brailler)
 - [Clipman (Louis)](#clipman)
 - [DexedAccessible (Homme)](#dexedaccessible)
 - [Emacspeak (Raman)](#emacspeak)
