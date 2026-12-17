@@ -1,10 +1,10 @@
 ---
 title: "Blind Developers"
-subtitle: "A Directory of 52 Creators of Apps While Blind or Low Vision"
+subtitle: "A Directory of 53 Creators of Apps While Blind or Low Vision"
 description: "A directory of software developers who are blind or have low vision, each with up to three of their own apps and where to get them."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v2.42.0"
+version: "v2.43.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -27,7 +27,7 @@ keywords:
   - open source
 ---
 
-This directory lists 52 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
+This directory lists 53 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Apps](https://jamalmazrui.github.io/BlindApps/), turns this one around: it lists every qualifying app by these developers, each with its platform, its technology, and any AI involved, plus statistics on the whole collection.
 
@@ -46,7 +46,7 @@ Developers are listed alphabetically by last name, with the projects grouped by 
 
 This directory is English-language in scope: it relies on documentation, code, and sources available in English. Blind developers who build and publish in other languages are not represented here.
 
-Version 2.42.0, December 2026
+Version 2.43.0, December 2026
 
 ## Table of Contents
 
@@ -90,6 +90,7 @@ Version 2.42.0, December 2026
   - [Deenadayalan Moodley](#dev-moodley)
   - [Mark Morad](#dev-morad)
   - [Marc Mulcahy](#dev-mulcahy)
+  - [Atakan Nalbant](#dev-nalbant)
   - [Ken Perry](#dev-perry)
   - [André Polykanine](#dev-polykanine)
   - [T. V. Raman](#dev-raman)
@@ -108,7 +109,7 @@ Version 2.42.0, December 2026
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 52 developers have 217 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
+- Between them, the 53 developers have 218 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
 - Nearly half the developers have one app listed, and 10 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
 - 100 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
 
@@ -692,6 +693,13 @@ Profiles: [LinkedIn](https://www.linkedin.com/in/marcmulcahy/).
 #### [VoiceView](https://www.amazon.com/b?node=21213727011) {#voiceview}
 Amazon's built-in screen reader for Fire tablets, Fire TV, and Echo Show smart displays.
 
+### Atakan Nalbant {#dev-nalbant}
+
+A blind developer in Turkey, founder and CEO of Binclusive, an accessibility platform for product teams, and builder of its Content Studio for audio description.
+
+#### [Binclusive Content Studio](https://studio.binclusive.io/signup) {#binclusive-content-studio}
+An AI audio description studio for blind and visually impaired viewers, which continues his earlier Omni Describer project.
+
 ### Ken Perry {#dev-perry}
 
 Senior software engineer at the American Printing House for the Blind (APH) and a volunteer programming instructor; a contributor to the Liblouis braille translation library (see [Liblouis](#liblouis)).
@@ -1022,6 +1030,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 ### Web services and online tools
 - [ART (Breitenfeldt)](#art)
 - [Audiom (Biggs)](#audiom)
+- [Binclusive Content Studio (Nalbant)](#binclusive-content-studio)
 - [Budget Tracker (Huffman)](#budget-tracker)
 - [CAPTCHA Be Gone (Toth)](#captcha-be-gone)
 - [FRAME PDF Studio (Breitenfeldt)](#frame-pdf-studio)
