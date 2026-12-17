@@ -1,6 +1,6 @@
 ---
 title: "Blind Developers"
-subtitle: "A Directory of 51 Creators of Apps While Blind or Low Vision"
+subtitle: "A Directory of 52 Creators of Apps While Blind or Low Vision"
 description: "A directory of software developers who are blind or have low vision, each with up to three of their own apps and where to get them."
 author: "Jamal Mazrui"
 date: "December 2026"
@@ -27,7 +27,7 @@ keywords:
   - open source
 ---
 
-This directory lists 51 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
+This directory lists 52 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Apps](https://jamalmazrui.github.io/BlindApps/), turns this one around: it lists every qualifying app by these developers, each with its platform, its technology, and any AI involved, plus statistics on the whole collection.
 
@@ -57,6 +57,7 @@ Version 2.42.0, December 2026
   - [Taylor Arndt](#dev-arndt)
   - [Sina Bahram](#dev-bahram)
   - [Toni Barth](#dev-barth)
+  - [Brandon Biggs](#dev-biggs)
   - [Jeff Bishop](#dev-bishop)
   - [John Boyer](#dev-boyer)
   - [Brandon Bracey](#dev-bracey)
@@ -107,9 +108,9 @@ Version 2.42.0, December 2026
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 51 developers have 217 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
+- Between them, the 52 developers have 217 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
 - Nearly half the developers have one app listed, and 10 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
-- 101 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
+- 100 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
 
 ## Developers (Alphabetical by Last Name)
 
@@ -166,6 +167,13 @@ Profiles: [GitHub](https://github.com/Timtam).
 
 #### [RABBIT](https://github.com/Timtam/rabbit) {#rabbit}
 The REAPER Accessibility Bootstrap and Bundle Installation Tool, a small Windows and macOS program, written in Rust, that installs and keeps up to date REAPER, OSARA, SWS, ReaPack, ReaKontrol, and other extensions in a few steps, so a screen reader user need not hunt through download pages or fight inaccessible installers.
+
+### Brandon Biggs {#dev-biggs}
+
+A nearly blind researcher and the CEO of XR Navigation, who developed Audiom as a Georgia Tech Ph.D. student and engineer at the Smith-Kettlewell Eye Research Institute.
+
+#### [Audiom](https://audiom.net/) {#audiom}
+A map viewer and editor that blind people can explore by sound and text, built with Christopher Toth at XR Navigation and the Smith-Kettlewell Eye Research Institute.
 
 ### Jeff Bishop {#dev-bishop}
 
@@ -359,7 +367,7 @@ JAWS scripts that make Zoom meetings easier to run and join, with sound cues for
 ### Jim Homme {#dev-homme}
 
 An accessibility consultant with more than 27 years in information technology, who has led teams of accessibility specialists, trained many thousands of people in digital accessibility, and works daily with JAWS, NVDA, Narrator, VoiceOver and TalkBack.
-Profiles: [VoiceAmerica guest page](https://www.voiceamerica.com/guest/59028/jim-homme), [GitHub](https://github.com/jhomme).
+Profiles: [GitHub](https://github.com/jhomme), [VoiceAmerica guest page](https://www.voiceamerica.com/guest/59028/jim-homme).
 
 #### [DexedAccessible](https://github.com/jhomme/dexedAccessible) {#dexedaccessible}
 An accessible fork of the open-source Dexed synthesizer, a software version of Yamaha's 1980s DX7, made usable with VoiceOver as a standalone program and inside Logic Pro, with downloads for macOS, Windows and Linux, the last two not yet tested.
@@ -1013,6 +1021,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 
 ### Web services and online tools
 - [ART (Breitenfeldt)](#art)
+- [Audiom (Biggs)](#audiom)
 - [Budget Tracker (Huffman)](#budget-tracker)
 - [CAPTCHA Be Gone (Toth)](#captcha-be-gone)
 - [FRAME PDF Studio (Breitenfeldt)](#frame-pdf-studio)
