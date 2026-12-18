@@ -1,10 +1,10 @@
 ---
 title: "Blind Developers"
-subtitle: "A Directory of 54 Creators of Apps While Blind or Low Vision"
+subtitle: "A Directory of 55 Creators of Apps While Blind or Low Vision"
 description: "A directory of software developers who are blind or have low vision, each with up to three of their own apps and where to get them."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v2.44.0"
+version: "v2.45.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -27,7 +27,7 @@ keywords:
   - open source
 ---
 
-This directory lists 54 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
+This directory lists 55 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Apps](https://jamalmazrui.github.io/BlindApps/), turns this one around: it lists every qualifying app by these developers, each with its platform, its technology, and any AI involved, plus statistics on the whole collection.
 
@@ -46,7 +46,7 @@ Developers are listed alphabetically by last name, with the projects grouped by 
 
 This directory is English-language in scope: it relies on documentation, code, and sources available in English. Blind developers who build and publish in other languages are not represented here.
 
-Version 2.44.0, December 2026
+Version 2.45.0, December 2026
 
 ## Table of Contents
 
@@ -75,6 +75,7 @@ Version 2.44.0, December 2026
   - [Jonathan Godfrey](#dev-godfrey)
   - [Glen Gordon](#dev-gordon)
   - [Brian Hartgen](#dev-hartgen)
+  - [Ted Henter](#dev-henter)
   - [Jim Homme](#dev-homme)
   - [Elizabeth Huffman](#dev-huffman)
   - [Meriç Karaca](#dev-karaca)
@@ -110,7 +111,7 @@ Version 2.44.0, December 2026
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 54 developers have 219 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
+- Between them, the 55 developers have 219 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
 - Nearly half the developers have one app listed, and 10 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
 - 101 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
 
@@ -372,6 +373,14 @@ A suite of JAWS scripts that simplifies common Windows tasks for users of all ex
 
 #### [Zoom Professional Scripts](https://hartgenconsultancy.com/zoom-professional-scripts/) {#zoom-meetings}
 JAWS scripts that make Zoom meetings easier to run and join, with sound cues for muted participants and raised hands and quick moves between the participants list and waiting room.
+
+### Ted Henter {#dev-henter}
+
+Blind since a 1978 car accident, he co-founded Henter-Joyce in 1987 and led the creation of the JAWS screen reader.
+Profiles: [Wikipedia](https://en.wikipedia.org/wiki/Ted_Henter).
+
+#### [JAWS](https://www.freedomscientific.com/products/software/jaws/) {#jaws-henter}
+He co-founded Henter-Joyce, the company that made JAWS, and wrote its first version with Rex Skipper.
 
 ### Jim Homme {#dev-homme}
 
@@ -857,6 +866,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [FM-DX Servers Lister (Dash)](#fmdx-servers-lister)
 - [HearthstoneAccess Patcher (Leiby)](#hearthstone-patcher)
 - [JAWS (Gordon)](#jaws)
+- [JAWS (Henter)](#jaws-henter)
 - [LWorks audio games (Erven)](#lworks)
 - [Mini Load (Dash)](#mini-load)
 - [NVDA (Curran and Teh)](#nvda)
