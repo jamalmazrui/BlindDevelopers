@@ -1,10 +1,10 @@
 ---
 title: "Blind Developers"
-subtitle: "A Directory of 55 Creators of Apps While Blind or Low Vision"
+subtitle: "A Directory of 57 Creators of Apps While Blind or Low Vision"
 description: "A directory of software developers who are blind or have low vision, each with up to three of their own apps and where to get them."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v2.45.0"
+version: "v2.46.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -27,7 +27,7 @@ keywords:
   - open source
 ---
 
-This directory lists 55 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
+This directory lists 57 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Apps](https://jamalmazrui.github.io/BlindApps/), turns this one around: it lists every qualifying app by these developers, each with its platform, its technology, and any AI involved, plus statistics on the whole collection.
 
@@ -46,7 +46,7 @@ Developers are listed alphabetically by last name, with the projects grouped by 
 
 This directory is English-language in scope: it relies on documentation, code, and sources available in English. Blind developers who build and publish in other languages are not represented here.
 
-Version 2.45.0, December 2026
+Version 2.46.0, December 2026
 
 ## Table of Contents
 
@@ -78,6 +78,7 @@ Version 2.45.0, December 2026
   - [Ted Henter](#dev-henter)
   - [Jim Homme](#dev-homme)
   - [Elizabeth Huffman](#dev-huffman)
+  - [VaShaun Jones](#dev-jones-vashaun)
   - [Meriç Karaca](#dev-karaca)
   - [Doug Lee](#dev-dlee)
   - [Joseph Lee](#dev-jlee)
@@ -104,6 +105,7 @@ Version 2.45.0, December 2026
   - [James "Jamie" Teh](#dev-teh)
   - [Carter Temm](#dev-temm)
   - [Christopher "Q" Toth](#dev-toth)
+  - [Harrison Tu](#dev-tu)
   - [Sam Tupy](#dev-tupy)
   - [Quinton Williams](#dev-williams)
 - [By the Numbers](#by-the-numbers)
@@ -111,7 +113,7 @@ Version 2.45.0, December 2026
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 55 developers have 219 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
+- Between them, the 57 developers have 223 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
 - Nearly half the developers have one app listed, and 10 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
 - 101 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
 
@@ -400,6 +402,14 @@ A screen-reader-friendly web page for recording medications for people and pets,
 
 #### [Budget Tracker](https://ehuffman1706.github.io/Budget-App-HTML/) {#budget-tracker}
 A web page for tracking income and expenses, with dates received, due and paid, and a running balance.
+
+### VaShaun Jones {#dev-jones-vashaun}
+
+A blind entrepreneur who runs Fedora Outlier, a company whose products are made by blind people for blind people, and who builds its iPhone apps.
+Profiles: [AppleVis](https://www.applevis.com/forum/developer-announcements/paper-secretary-reads-your-paper-mail-tells-you-what-it-remembers-it), [Website](https://fedoraoutlier.com/paper-secretary).
+
+#### [Paper Secretary](https://apps.apple.com/us/app/paper-secretary/id6834084891) {#paper-secretary}
+Reads paper mail and digital bills aloud on the iPhone, telling who sent each piece, what it is, what is owed and when, and remembers it for later questions, with an add-on that fills and signs forms by voice.
 
 ### Meriç Karaca {#dev-karaca}
 
@@ -829,6 +839,17 @@ Co-created NVDA Remote; see the full entry under [NVDA Remote](#nvda-remote).
 #### [QRead](https://getaccessibleapps.com/) {#qread}
 An accessible Windows e-reader for documents and books.
 
+### Harrison Tu {#dev-tu}
+
+A totally blind iOS and watchOS developer, known on AppleVis as techluver, who makes apps that speak so players and travelers can keep their eyes free.
+Profiles: [AppleVis](https://www.applevis.com/comment/121882).
+
+#### [DeyesFree](https://apps.apple.com/us/app/deyesfree/id1551470604) {#deyesfree}
+A dice roller for iPhone and Apple Watch whose recorded voice speaks every die and the total, built for blind and low-vision players.
+
+#### [GoTalker](https://apps.apple.com/us/app/id1563978592) {#gotalker}
+A talking phrasebook for the Apple Watch that speaks more than 1,000 travel words and phrases in other languages, offline.
+
 ### Sam Tupy {#dev-tupy}
 
 C++ developer focused on accessible games and game tooling.
@@ -917,8 +938,11 @@ Each project links back to its full entry above, ordered by title. Projects that
 ### iOS apps (iPhone and iPad)
 - [ACB Link (Doise)](#acb-link)
 - [Clipman (Louis)](#clipman)
+- [DeyesFree (Tu)](#deyesfree)
+- [GoTalker, on the Apple Watch (Tu)](#gotalker)
 - [Intersector (Salsiccia)](#intersector)
 - [Lumin (Ganesh)](#lumin)
+- [Paper Secretary (Jones)](#paper-secretary)
 - [Paperback, awaiting App Store review (Gillespie)](#paperback)
 - [Perspective Intelligence (Doise)](#perspective-intelligence)
 - [Ramblio (Stirland)](#ramblio)
