@@ -1,10 +1,10 @@
 ---
 title: "Blind Developers"
-subtitle: "A Directory of 57 Creators of Apps While Blind or Low Vision"
+subtitle: "A Directory of 64 Creators of Apps While Blind or Low Vision"
 description: "A directory of software developers who are blind or have low vision, each with up to three of their own apps and where to get them."
 author: "Jamal Mazrui"
 date: "December 2026"
-version: "v2.46.0"
+version: "v2.48.0"
 lang: en-US
 license: "CC BY-SA 4.0"
 license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
@@ -27,7 +27,7 @@ keywords:
   - open source
 ---
 
-This directory lists 57 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
+This directory lists 64 developers who are blind or have low vision, along with software each has built. It is meant as a resource for aspiring blind developers and as a way to find and reach the developers listed.
 
 This is one of three companion directories, alongside [Blind Authors](https://jamalmazrui.github.io/BlindAuthors/) and [Blind Presenters](https://jamalmazrui.github.io/BlindPresenters/), and all three are merged in [Blind Creators](https://jamalmazrui.github.io/BlindCreators/). A related directory, [Blind Apps](https://jamalmazrui.github.io/BlindApps/), turns this one around: it lists every qualifying app by these developers, each with its platform, its technology, and any AI involved, plus statistics on the whole collection.
 
@@ -46,7 +46,7 @@ Developers are listed alphabetically by last name, with the projects grouped by 
 
 This directory is English-language in scope: it relies on documentation, code, and sources available in English. Blind developers who build and publish in other languages are not represented here.
 
-Version 2.46.0, December 2026
+Version 2.48.0, December 2026
 
 ## Table of Contents
 
@@ -54,6 +54,7 @@ Version 2.46.0, December 2026
   - [Tony Acosta](#dev-acosta)
   - [Nicholas Adams](#dev-adams)
   - [Gianluca Apollaro](#dev-apollaro)
+  - [Sarper Arıkan](#dev-arikan)
   - [Taylor Arndt](#dev-arndt)
   - [Sina Bahram](#dev-bahram)
   - [Toni Barth](#dev-barth)
@@ -65,7 +66,9 @@ Version 2.46.0, December 2026
   - [Matt Campbell](#dev-campbell)
   - [Michael "Mick" Curran](#dev-curran)
   - [Dash](#dev-dash)
+  - [Andrea Dessolis](#dev-dessolis)
   - [Michael Doise](#dev-doise)
+  - [Ahmed Samy El-khouly](#dev-samy)
   - [Liam Erven](#dev-erven)
   - [Kelly Ford](#dev-ford)
   - [Sriram Ganesh](#dev-ganesh)
@@ -79,6 +82,7 @@ Version 2.46.0, December 2026
   - [Jim Homme](#dev-homme)
   - [Elizabeth Huffman](#dev-huffman)
   - [VaShaun Jones](#dev-jones-vashaun)
+  - [Cory Kadlik](#dev-kadlik)
   - [Meriç Karaca](#dev-karaca)
   - [Doug Lee](#dev-dlee)
   - [Joseph Lee](#dev-jlee)
@@ -92,6 +96,7 @@ Version 2.46.0, December 2026
   - [Tyler Merren](#dev-merren)
   - [Deenadayalan Moodley](#dev-moodley)
   - [Mark Morad](#dev-morad)
+  - [Jonathan Mosen](#dev-mosen)
   - [Marc Mulcahy](#dev-mulcahy)
   - [Atakan Nalbant](#dev-nalbant)
   - [Ken Perry](#dev-perry)
@@ -107,15 +112,17 @@ Version 2.46.0, December 2026
   - [Christopher "Q" Toth](#dev-toth)
   - [Harrison Tu](#dev-tu)
   - [Sam Tupy](#dev-tupy)
+  - [Jamie Wallace](#dev-wallace)
   - [Quinton Williams](#dev-williams)
+  - [Kamal Yaser](#dev-yaser)
 - [By the Numbers](#by-the-numbers)
 - [Projects by Platform](#projects-by-platform)
 
 ## By the Numbers {#by-the-numbers}
 
-- Between them, the 57 developers have 223 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
-- Nearly half the developers have one app listed, and 10 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 27.
-- 101 apps run on Windows, the most common platform; 44 are JAWS scripts and 27 live inside NVDA.
+- Between them, the 64 developers have 251 apps, all listed in [Blind Apps](https://jamalmazrui.github.io/BlindApps/); some apps are the work of more than one developer.
+- Nearly half the developers have one app listed, and 13 have five or more; Doug Lee leads with 47, then Andre "Onj" Louis with 28.
+- 118 apps run on Windows, the most common platform; 45 are JAWS scripts and 32 live inside NVDA.
 
 ## Developers (Alphabetical by Last Name)
 
@@ -142,6 +149,14 @@ Profiles: [GitHub](https://github.com/GianlucaApollaro).
 
 #### [GitHub Downloader](https://github.com/GianlucaApollaro/Github-Downloader) {#github-downloader}
 A Windows desktop app, built with Python and wxPython, for searching a GitHub repository's releases and downloading their files, designed for NVDA and JAWS, with keyboard shortcuts and English, Italian and Spanish interfaces. Its README says it was built with AI-assisted "vibe coding".
+
+### Sarper Arıkan {#dev-arikan}
+
+A blind developer and digital accessibility specialist in Türkiye, whose work also includes AccessiMind Reader, a screen reader.
+Profiles: [GitHub](https://github.com/sarperarikan).
+
+#### [AccessiMind OS](https://github.com/sarperarikan/AccessiMind-OS) {#accessimind-os}
+A Debian Linux desktop you can work by ear and keyboard, with a spoken startup menu and its own screen reader, run from a USB drive or inside Windows.
 
 ### Taylor Arndt {#dev-arndt}
 
@@ -264,6 +279,20 @@ A lightweight downloader for media from popular platforms, built on yt-dlp and F
 #### [FM-DX Servers Lister](https://tdprograms.ovh/pfiles/FmdxServersLister.rar) {#fmdx-servers-lister}
 Lists public FM-DX radio receivers by country, with search, favourites, and status details, replacing a map that screen readers cannot use.
 
+### Andrea Dessolis {#dev-dessolis}
+
+An Italian guitarist and programmer who lost his sight as an adult and writes Windows programs and NVDA add-ons.
+Profiles: [GitHub](https://github.com/AndreaDessolis), [Website](https://andreadessolis.com/en/index.html).
+
+#### [Gram Access](https://andreadessolis.com/en/gramaccess.html) {#gram-access}
+Brings Telegram's chats, groups, channels, calls and voice message transcripts into one Windows program made for NVDA and JAWS, in English, Italian and Spanish.
+
+#### [Studio Player](https://andreadessolis.com/en/studio-player.html) {#studio-player}
+Helps you learn music by ear, with speed and pitch control, loops, separate parts, chords and a tuner.
+
+#### [HDX Recorder](https://andreadessolis.com/en/hdx-recorder.html) {#hdx-recorder}
+Records audio and video, and runs a radio broadcast from a control room with a mixer and effects.
+
 ### Michael Doise {#dev-doise}
 
 iOS and macOS developer, creator of the Perspective suite of apps and the engineer behind the ACB Link app.
@@ -277,6 +306,20 @@ A private, on-device AI assistant for iPhone, iPad, and Mac that chats, transcri
 
 #### [WayAround](https://apps.apple.com/us/app/wayaround-tag-and-scan/id1294361140) {#wayaround}
 A smartphone labeling app for iPhone, iPad, and Android whose mobile versions he develops: users tap reusable NFC WayTags to record and read back custom details about clothing, medications, food, and other everyday items.
+
+### Ahmed Samy El-khouly {#dev-samy}
+
+A blind software engineer and accessibility consultant who builds the tools he needs first, then gives them away.
+Profiles: [GitHub](https://github.com/ahmedthebest31).
+
+#### [PureLink](https://github.com/ahmedthebest31/PureLink) {#purelink}
+Watches your clipboard and cleans the links you copy, removing tracking codes before you share them.
+
+#### [naqlink](https://github.com/ahmedthebest31/naqlink) {#naqlink}
+Turns one computer into a small file server, so a phone, tablet or TV on the same network can fetch and send files with only a web browser.
+
+#### [Navigation Sounds](https://github.com/ahmedthebest31/navsounds) {#navigation-sounds}
+Plays a sound for each kind of element and its state, so you can skim a page or a program by ear without hearing every word.
 
 ### Liam Erven {#dev-erven}
 
@@ -410,6 +453,14 @@ Profiles: [AppleVis](https://www.applevis.com/forum/developer-announcements/pape
 
 #### [Paper Secretary](https://apps.apple.com/us/app/paper-secretary/id6834084891) {#paper-secretary}
 Reads paper mail and digital bills aloud on the iPhone, telling who sent each piece, what it is, what is owed and when, and remembers it for later questions, with an add-on that fills and signs forms by voice.
+
+### Cory Kadlik {#dev-kadlik}
+
+The assistive technology manager at Perkins School for the Blind in Massachusetts, who is blind and once studied at the school.
+Profiles: [GitHub](https://github.com/corykad).
+
+#### [Google Workspace for JAWS](https://github.com/corykad/google-workspace-for-jaws) {#google-workspace-for-jaws}
+Gives Gmail, Google Calendar, Google Contacts and Google Chat the keys and spoken reading of Outlook, with safe practice lessons that never touch your real mail.
 
 ### Meriç Karaca {#dev-karaca}
 
@@ -712,6 +763,14 @@ Profiles: [Website](https://scribeme-ai.com).
 #### [ScribeMe](https://apps.apple.com/us/app/scribeme/id6739640292) {#scribeme}
 An AI-powered accessibility assistant for iPhone and iPad that makes documents and images accessible, with OCR in more than fifty languages that labels headings, lists, and tables and generates alt text, plus a Live Assist mode that describes surroundings continuously in real time and works with Meta AI glasses.
 
+### Jonathan Mosen {#dev-mosen}
+
+A broadcaster and author, blind since birth, who founded the internet radio station Mushroom FM and hosts the National Federation of the Blind's Access On podcast.
+Profiles: [Website](https://mosen.org/).
+
+#### [Voice-O-Matic](https://mosen.org/voiceomatic/) {#voice-o-matic}
+Turns a script into finished speech for audiobooks, podcasts and radio promos, with several voices, music and sound effects, and lets you repair only the sentences you change, all from the keyboard.
+
 ### Marc Mulcahy {#dev-mulcahy}
 
 Principal software development engineer at Amazon Lab126 who created the first working prototype of the Orca screen reader and co-founded LevelStar.
@@ -861,6 +920,16 @@ The NonVisual Gaming Toolkit, a cross-platform engine and scripting environment 
 #### [Survive the Wild](https://samtupy.com/) {#survive-the-wild}
 A multiplayer survival audio game.
 
+### Jamie Wallace {#dev-wallace}
+
+A developer with low vision who builds iPhone, iPad and Mac apps for people who use VoiceOver.
+
+#### [PetalFeed](https://apps.apple.com/us/app/petalfeed-rss-reader/id6760257782) {#petalfeed}
+A garden-themed RSS reader built for VoiceOver that follows blogs, Mastodon, Bluesky and YouTube, reads articles aloud one after another, and can summarize them on the device.
+
+#### [jKey](https://apps.apple.com/us/app/jkey-accessible-keyboard/id6746700520) {#jkey}
+An iPhone and iPad keyboard that groups its letters into five clusters, so people who find small keys hard to hit can type with fewer mistakes, with VoiceOver support and word prediction.
+
 ### Quinton Williams {#dev-williams}
 
 A totally blind developer who learned Swift by building real projects with AI tools such as Claude Code, studying the code as he goes, and published his first app in 2026.
@@ -869,11 +938,26 @@ Profiles: [AppleVis interview](https://www.applevis.com/podcasts/applevis-extra-
 #### [VAL: Voice, Alarm & Chimes](https://apps.apple.com/us/app/val-voice-alarm-chimes/id6760596283) {#val}
 A customizable talking and chiming clock for iPhone and Mac, compatible with Steve's Talking Clock files, with alarms scheduled through Apple's AlarmKit so they get through Focus and silent mode; a paid app chosen as AppleVis AnonyMouse's App Pick of the Month for May 2026.
 
+### Kamal Yaser {#dev-yaser}
+
+A blind teacher of the Quran, in Arabic, German and English, who builds NVDA add-ons and tools for digitizing Arabic books.
+Profiles: [GitHub](https://github.com/kamalyaser31).
+
+#### [Instant Access](https://github.com/kamalyaser31/instantAccess) {#instant-access}
+Gives NVDA one key that opens your own private keyboard, where a single letter opens a program, folder or website, or runs a chain of steps.
+
+#### [Audio Switcher](https://github.com/kamalyaser31/nvda-audio-switcher) {#audio-switcher}
+Changes your Windows speaker or microphone with one key from anywhere, and can switch a whole set of devices at once.
+
+#### [Slash Menus](https://github.com/kamalyaser31/slashMenus) {#slash-menus}
+Makes NVDA read the lists that open when you type a slash or an at sign in programs such as ChatGPT, Claude and WhatsApp.
+
 ## Projects by Platform {#projects-by-platform}
 
 Each project links back to its full entry above, ordered by title. Projects that span platforms appear in more than one group. For every app by these developers, grouped by platform, category, and developer, see [Blind Apps](https://jamalmazrui.github.io/BlindApps/).
 
 ### Windows desktop applications
+- [AccessiMind OS (Arıkan)](#accessimind-os)
 - [Anova Oven Bridge (Bahram)](#anova-oven-bridge)
 - [Audir (Audio Director Manager) (Lee)](#dlee-audir)
 - [BlindFB (Bracey)](#blindfb)
@@ -885,15 +969,19 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [Clipman (Louis)](#clipman)
 - [DexedAccessible (Homme)](#dexedaccessible)
 - [FM-DX Servers Lister (Dash)](#fmdx-servers-lister)
+- [Gram Access (Dessolis)](#gram-access)
+- [HDX Recorder (Dessolis)](#hdx-recorder)
 - [HearthstoneAccess Patcher (Leiby)](#hearthstone-patcher)
 - [JAWS (Gordon)](#jaws)
 - [JAWS (Henter)](#jaws-henter)
 - [LWorks audio games (Erven)](#lworks)
 - [Mini Load (Dash)](#mini-load)
+- [naqlink (El-khouly)](#naqlink)
 - [NVDA (Curran and Teh)](#nvda)
 - [OSARA (Teh)](#osara)
 - [Paperback (Gillespie)](#paperback)
 - [PlanCake (Polykanine)](#plancake)
+- [PureLink (El-khouly)](#purelink)
 - [QRead (Toth)](#qread)
 - [QuickMail (Ford)](#quickmail)
 - [Quill (Bishop and Arndt)](#quill)
@@ -905,11 +993,13 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [Sensor Readout (Louis)](#sensor-readout)
 - [SIC! (Polykanine)](#sic)
 - [SpotKeys (Leiby)](#spotkeys)
+- [Studio Player (Dessolis)](#studio-player)
 - [Survive the Wild (Tupy)](#survive-the-wild)
 - [TD Sound Manager (Dash)](#td-sound-manager)
 - [TG Drop Deck (Gebhard)](#tg-drop-deck)
 - [Time Zone Teller (Leiby)](#time-zone-teller)
 - [TweeseCake (Stirland)](#tweesecake)
+- [Voice-O-Matic (Mosen)](#voice-o-matic)
 - [Word Champion (Gebhard)](#word-champion)
 
 ### macOS desktop applications
@@ -926,6 +1016,8 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [OSARA (Teh)](#osara)
 - [Paperback (Gillespie)](#paperback)
 - [Perspective Intelligence (Doise)](#perspective-intelligence)
+- [PetalFeed (Wallace)](#petalfeed)
+- [PureLink (El-khouly)](#purelink)
 - [Quill (Bishop and Arndt)](#quill)
 - [RABBIT (Barth)](#rabbit)
 - [Ramblio (Stirland)](#ramblio)
@@ -941,10 +1033,12 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [DeyesFree (Tu)](#deyesfree)
 - [GoTalker, on the Apple Watch (Tu)](#gotalker)
 - [Intersector (Salsiccia)](#intersector)
+- [jKey (Wallace)](#jkey)
 - [Lumin (Ganesh)](#lumin)
 - [Paper Secretary (Jones)](#paper-secretary)
 - [Paperback, awaiting App Store review (Gillespie)](#paperback)
 - [Perspective Intelligence (Doise)](#perspective-intelligence)
+- [PetalFeed (Wallace)](#petalfeed)
 - [Ramblio (Stirland)](#ramblio)
 - [ReVision Fitness (Merren)](#revision-fitness)
 - [ScribeMe (Morad)](#scribeme)
@@ -968,6 +1062,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [zEdit (Karaca)](#zedit)
 
 ### Linux and cross-platform desktop
+- [AccessiMind OS (Arıkan)](#accessimind-os)
 - [AccessKit (Campbell)](#accesskit)
 - [Anova Oven Bridge (Bahram)](#anova-oven-bridge)
 - [BlindFB (Bracey)](#blindfb)
@@ -980,16 +1075,21 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [Emacspeak (Raman)](#emacspeak)
 - [NVGT (Tupy)](#nvgt)
 - [Paperback (Gillespie)](#paperback)
+- [PureLink (El-khouly)](#purelink)
 - [scrfix (Lee)](#dlee-scrfix)
 - [tdsr (Spivey)](#tdsr)
 
 ### NVDA add-ons
 - [Add-on Updater (Joseph Lee)](#addon-updater)
 - [AI Content Describer (Temm)](#ai-content-describer)
+- [Audio Switcher (Yaser)](#audio-switcher)
 - [BrowserNav (Malykh)](#browsernav)
+- [Instant Access (Yaser)](#instant-access)
+- [Navigation Sounds (El-khouly)](#navigation-sounds)
 - [NVDA add-ons (Riemer)](#riemer-addons)
 - [NVDA Coach (Gebhard)](#nvda-coach)
 - [NVDA Remote (Spivey and Toth)](#nvda-remote)
+- [Slash Menus (Yaser)](#slash-menus)
 - [soundWave (Louis)](#soundwave)
 - [StationPlaylist (Joseph Lee)](#stationplaylist)
 - [TeamSpeak NVDA Add-on (Lee)](#dlee-teamspeak-nvda)
@@ -1010,6 +1110,7 @@ Each project links back to its full entry above, ordered by title. Projects that
 - [Dixa JAWS Scripts (Lee)](#dlee-dixa)
 - [Dropbox JAWS Scripts (Lee)](#dlee-dropbox)
 - [GoldWave JAWS Scripts (Lee)](#dlee-goldwave)
+- [Google Workspace for JAWS (Kadlik)](#google-workspace-for-jaws)
 - [Hayaemon JAWS Scripts (Lee)](#dlee-hayaemon)
 - [iaxRpt JAWS Scripts (Lee)](#dlee-iaxrpt)
 - [J-Say (Hartgen)](#jsay)
